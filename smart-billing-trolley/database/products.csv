@@ -1,0 +1,52 @@
+product_id,product_name,category,description,price,stock_quantity,gst_rate,discount_percent,image,is_featured
+1,Aashirvaad Whole Wheat Atta 5kg,Grocery,Stone-ground whole wheat flour for soft rotis.,265,60,0,5,default.png,1
+2,Tata Salt 1kg,Grocery,Vacuum evaporated iodised salt.,28,120,0,0,default.png,0
+3,Fortune Sunflower Oil 1L,Grocery,Refined sunflower cooking oil.,145,80,5,8,default.png,1
+4,Toor Dal 1kg,Grocery,Unpolished split pigeon peas.,165,70,0,0,default.png,0
+5,India Gate Basmati Rice 5kg,Grocery,Long grain aged basmati rice.,520,40,5,10,default.png,1
+6,Sugar 1kg,Grocery,Refined white sugar.,48,100,5,0,default.png,0
+7,Tata Tea Gold 500g,Grocery,Premium blend CTC tea leaves.,285,50,5,6,default.png,0
+8,Everest Turmeric Powder 200g,Grocery,Pure haldi powder.,62,90,5,0,default.png,0
+9,Moong Dal 1kg,Grocery,"Split green gram, quick cooking.",135,65,0,0,default.png,0
+10,Banana Robusta 1 dozen,Fruits,Fresh ripe bananas.,55,80,0,0,default.png,1
+11,Apple Shimla 1kg,Fruits,Crisp red apples from Himachal.,180,50,0,5,default.png,1
+12,Orange Nagpur 1kg,Fruits,Juicy sweet oranges.,90,60,0,0,default.png,0
+13,Grapes Seedless 500g,Fruits,Green seedless grapes.,75,45,0,0,default.png,0
+14,Pomegranate 1kg,Fruits,Ruby red pomegranates.,160,35,0,10,default.png,0
+15,Papaya 1pc,Fruits,"Ripe papaya, approx 1kg.",50,30,0,0,default.png,0
+16,Tomato 1kg,Vegetables,Fresh red tomatoes.,40,100,0,0,default.png,1
+17,Onion 1kg,Vegetables,Farm fresh onions.,35,120,0,0,default.png,0
+18,Potato 1kg,Vegetables,Washed potatoes.,30,130,0,0,default.png,0
+19,Carrot 500g,Vegetables,Crunchy orange carrots.,35,70,0,0,default.png,0
+20,Spinach Palak 250g,Vegetables,Fresh green spinach leaves.,25,40,0,0,default.png,0
+21,Cauliflower 1pc,Vegetables,Fresh white cauliflower.,45,50,0,0,default.png,0
+22,Amul Taza Toned Milk 1L,Dairy,Pasteurised toned milk.,68,90,0,0,default.png,1
+23,Amul Butter 100g,Dairy,Salted table butter.,58,80,12,0,default.png,1
+24,Fresh Paneer 200g,Dairy,Soft cottage cheese.,90,40,5,5,default.png,0
+25,Mother Dairy Curd 400g,Dairy,Thick set curd.,40,60,5,0,default.png,0
+26,Amul Cheese Slices 200g,Dairy,10 processed cheese slices.,140,45,12,8,default.png,0
+27,Amul Pure Ghee 500ml,Dairy,"Clarified butter, rich aroma.",330,30,12,5,default.png,0
+28,Lays Classic Salted 52g,Snacks,Crispy potato chips.,20,150,12,0,default.png,1
+29,Maggi 2-Minute Noodles 70g,Snacks,Masala instant noodles.,14,200,12,0,default.png,1
+30,Parle-G Biscuits 800g,Snacks,Classic glucose biscuits family pack.,80,90,12,0,default.png,0
+31,Haldiram Aloo Bhujia 200g,Snacks,Spicy potato sev namkeen.,55,70,12,5,default.png,0
+32,Kurkure Masala Munch 90g,Snacks,Crunchy corn puffs.,20,120,12,0,default.png,0
+33,Oreo Biscuits 120g,Snacks,Chocolate sandwich cream biscuits.,40,85,18,0,default.png,0
+34,Cadbury Dairy Milk 50g,Snacks,Milk chocolate bar.,50,100,18,0,default.png,0
+35,Britannia White Bread 400g,Bakery,Soft sliced white bread.,45,50,0,0,default.png,1
+36,Whole Wheat Bread 400g,Bakery,Brown bread with whole wheat.,50,45,0,0,default.png,0
+37,Burger Buns 4pc,Bakery,Soft sesame burger buns.,40,35,0,0,default.png,0
+38,Milk Rusk 200g,Bakery,Crunchy tea-time rusk.,45,60,5,0,default.png,0
+39,Chocolate Muffin 2pc,Bakery,Freshly baked chocolate muffins.,60,25,18,10,default.png,0
+40,Dove Cream Beauty Soap 3x100g,Personal Care,Moisturising bathing bar pack.,150,70,18,10,default.png,1
+41,Colgate Strong Teeth 200g,Personal Care,Calcium boost toothpaste.,110,90,18,0,default.png,0
+42,Clinic Plus Shampoo 340ml,Personal Care,Strong and long hair shampoo.,195,55,18,12,default.png,0
+43,Dettol Handwash 200ml,Personal Care,Germ protection liquid handwash.,99,75,18,0,default.png,0
+44,Parachute Coconut Oil 500ml,Personal Care,Pure coconut hair oil.,215,50,18,5,default.png,0
+45,Nivea Soft Cream 100ml,Personal Care,Light moisturising cream.,140,40,18,0,default.png,0
+46,Surf Excel Easy Wash 1kg,Household Products,Detergent powder for clothes.,135,60,18,5,default.png,1
+47,Vim Dishwash Gel 500ml,Household Products,Lemon dishwash liquid gel.,105,70,18,0,default.png,0
+48,Harpic Toilet Cleaner 500ml,Household Products,Powerful toilet cleaner.,100,55,18,0,default.png,0
+49,Lizol Floor Cleaner 975ml,Household Products,Disinfectant floor cleaner.,215,45,18,10,default.png,0
+50,Scotch-Brite Scrub Pad 3pc,Household Products,Heavy duty scrub pads.,70,80,18,0,default.png,0
+51,Colin Glass Cleaner 500ml,Household Products,Streak-free glass cleaner.,95,40,18,0,default.png,0
